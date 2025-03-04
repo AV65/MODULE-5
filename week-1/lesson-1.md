@@ -46,11 +46,18 @@ We have provided a Figma design template for your Flower Delivery website. Pleas
 
 - Create a new folder named `frontend`. Note that the `frontend` and `backend` folder should be in the same repo folder.
 
+```bash
+flower-delivery-app/
+  ├── backend/
+  ├── frontend/
+  └── README.md
+```
+
 - Create the complete responsive web design of the figma design provided above.
 
 ## SUBMIT YOUR PROJECT:
 
-### After completing Milestone 2, do the following:
+### After completing Milestone 3, do the following:
 
 - **Create a Loom video**: Once completed, record a video of at least 4 minutes using Loom, with your face visible as you share your screen. Provide a detailed explanation of each component used in your code and how they interconnect. Note that the code will not be reviewed if the video does not meet the minimum requirements.
 
