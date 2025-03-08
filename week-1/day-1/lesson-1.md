@@ -67,6 +67,13 @@ flower-delivery-app/
     <img src="/assets/Add_Flower.jpg" alt="List Flower" style="width:40%;">
 </div>
 
+- NOTE: The admin should be able to delete any flower. You can add a delete button under the description for this purpose. Similarly, you can add an `-` or `X` symbol on each image of the flower that deletes it when clicked. An example is provided below where the item is deleted when the `-` symbol is clicked.
+
+<div style="text-align:center;">
+    <img src="/assets/Del_Flower.png" alt="List Flower" style="width:30%;">
+</div>
+
+
 - You are advised to use a library like `Multer` to handle picture uploads. Note that an adin should be able to click on the `upload` picture and select a picture from their local device.
 
 - There should be a pop up when a flower is added to the database. You are advised to use a React package for simplicity.
