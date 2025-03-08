@@ -1,5 +1,5 @@
 
-# Project: Flower Delivery Website [Milestone 3] (Frontend)
+# Project: Flower Delivery Website [Milestone 4] (Frontend)
 
 ## Sneak Peek: Build a Flower Delivery Website
 
@@ -42,12 +42,13 @@ We have provided a Figma design template for your Flower Delivery website. Pleas
 - **[Flower Delivery Website - Mobile, Tablet & Desktop Version (Responsive)](https://www.figma.com/community/file/1259217583079978202)**
 
 
-## Milestone 3:
+## Milestone 4:
 
 - Create a new folder named `frontend`. Note that the `frontend` and `backend` folder should be in the same repo folder.
 
 ```bash
 flower-delivery-app/
+  ├── admin/
   ├── backend/
   ├── frontend/
   └── README.md
@@ -65,11 +66,11 @@ flower-delivery-app/
 
 ## SUBMIT YOUR PROJECT:
 
-### After completing Milestone 3, do the following:
+### After completing Milestone 4, do the following:
 
 - **Create a Loom video**: Once completed, record a video of at least 4 minutes using Loom, with your face visible as you share your screen. Provide a detailed explanation of each component used in your code and how they interconnect. Note that the code will not be reviewed if the video does not meet the minimum requirements.
 
-- **Deploy the project**: Deploy your project on Render.com. NOTE: To avoid deployment errors, `.env` and the `node_modules` should not be pushed to GitHub. This can be done by including them in the `.gitignore` file.
+- **Deploy the project**: Deploy the frontend project on Render.com. NOTE: To avoid deployment errors, `.env` and the `node_modules` should not be pushed to GitHub. This can be done by including them in the `.gitignore` file.
 
 - **Add a professional README**: Update the README file for the project, including the link to your Loom recording and the render deployment.
 
