@@ -1,5 +1,5 @@
 
-# Project: Flower Delivery Website [Milestone 3] (Frontend)
+# Project: Flower Delivery Website [Milestone 3] (Frontend - Admin Panel)
 
 ## Sneak Peek: Build a Flower Delivery Website
 
@@ -44,16 +44,32 @@ We have provided a Figma design template for your Flower Delivery website. Pleas
 
 ## Milestone 3:
 
-- Create a new folder named `frontend`. Note that the `frontend` and `backend` folder should be in the same repo folder.
+- Create a new folder named `admin`. Note that the `admin` and `backend` folder should be in the same repo folder.
 
 ```bash
 flower-delivery-app/
+  ├── admin/
   ├── backend/
-  ├── frontend/
   └── README.md
 ```
+- The admin panel should have 2 routes
+- The routes should be `Flowers`, and `Add Flowers`.
+- The `Flowers` should be the landing page of the admin user.
+- The `Flowers` route should show all the flowers that have been added to the database. It should look like the screenshot attached below.
 
-- Create the complete responsive web design of the figma design provided above.
+<div style="text-align:center;">
+    <img src="/assets/Flowers.jpg" alt="Homepage" style="width:60%;">
+</div>
+
+- The `Add Flower` route should provide a form for the admin to add flowers to the database. It should look like the screenshot attached below.
+
+<div style="text-align:center;">
+    <img src="/assets/Add_Flower.jpg" alt="List Flower" style="width:60%;">
+</div>
+
+- You are advised to use a library like `Multer` to handle picture uploads. Note that an adin should be able to click on the `upload` picture and select a picture from their local device.
+
+- There should be a pop up when a flower is added to the database. You are advised to use a React package for simplicity.
 
 ## SUBMIT YOUR PROJECT:
 
@@ -61,7 +77,7 @@ flower-delivery-app/
 
 - **Create a Loom video**: Once completed, record a video of at least 4 minutes using Loom, with your face visible as you share your screen. Provide a detailed explanation of each component used in your code and how they interconnect. Note that the code will not be reviewed if the video does not meet the minimum requirements.
 
-- **Deploy the project**: Deploy your project on Render.com. NOTE: To avoid deployment errors, `.env` and the `node_modules` should not be pushed to GitHub. This can be done by including them in the `.gitignore` file.
+- **Deploy the project**: Deploy the admin panel frontend on Render.com. NOTE: To avoid deployment errors, `.env` and the `node_modules` should not be pushed to GitHub. This can be done by including them in the `.gitignore` file.
 
 - **Add a professional README**: Update the README file for the project, including the link to your Loom recording and the render deployment.
 
