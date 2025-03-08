@@ -58,13 +58,13 @@ flower-delivery-app/
 - The `Flowers` route should show all the flowers that have been added to the database. It should look like the screenshot attached below.
 
 <div style="text-align:center;">
-    <img src="/assets/Flowers.jpg" alt="Homepage" style="width:30%;">
+    <img src="/assets/Flowers.jpg" alt="Homepage" style="width:40%;">
 </div>
 
 - The `Add Flower` route should provide a form for the admin to add flowers to the database. It should look like the screenshot attached below.
 
 <div style="text-align:center;">
-    <img src="/assets/Add_Flower.jpg" alt="List Flower" style="width:30%;">
+    <img src="/assets/Add_Flower.jpg" alt="List Flower" style="width:40%;">
 </div>
 
 - You are advised to use a library like `Multer` to handle picture uploads. Note that an adin should be able to click on the `upload` picture and select a picture from their local device.
