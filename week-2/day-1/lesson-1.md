@@ -62,6 +62,7 @@ flower-delivery-app/
 - If you did not include OAuth, exclued the `Instantly login or sign up using Google` section.
 - Exclude the `Reset Your Passowrd` implementation.
 - NOTE: Users should not be able to add items to cart except they are signed in. That state can be tracked using `JWT Token` stored in local storage.
+- Watch this video to understand the general flow.
 
 
 ## SUBMIT YOUR PROJECT:

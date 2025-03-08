@@ -1,5 +1,5 @@
 
-# Project: Flower Delivery Website [Milestone 2] (Backend API)
+# Project: Flower Delivery Website [Milestone 5] (Full-stack)
 
 ## Sneak Peek: Build a Flower Delivery Website
 
@@ -7,7 +7,7 @@
     <img src="/assets/ecommerce.png" alt="Recipe Website" style="width:60%;">
 </div>
 
-## Learning Objectives
+## Learning Objective
 
 - Learn how to create an Express App using Node.
 - Learn how to create API end points.
@@ -15,6 +15,7 @@
 - Implement JWT for user authentication.
 - Implement Google OAuth **(Optional project requirement)**
 - Create a Pull Request following best practices.
+- Learn how to create a `FRONTEND` app in a seperate folder side-by-side with a `BACKEND` folder
 
 ## Description
 
@@ -41,79 +42,20 @@ We have provided a Figma design template for your Flower Delivery website. Pleas
 - **[Flower Delivery Website - Mobile, Tablet & Desktop Version (Responsive)](https://www.figma.com/community/file/1259217583079978202)**
 
 
-## Milestone 2:
+## Milestone 5:
 
-- Use the same folder structure in Milestone 1 to create a Model, Schema, Route and Controller for Users (`userModel.js, userRoutes.js and userController.js`). To ensure proper authentication, you will need to use the `Validator`, `bcrypt` and `JWT` packages.
-
-- The userSchema should look similar to this:
-
-```javascript
-const userSchema = new Schema({
-    name: {
-        type: String,
-        required: true
-    },
-    email: {
-        type: String,
-        required: true,
-        unique: true
-    },
-    password: {
-        type: String,
-        required: true
-    },
-    cartData: {
-        type: Object,
-        default: {}
-    }
-}, {minimize: false})
-```
-The `cartData` is important to ensure that each user has a seperate cart for saving their items.
-
-- If you would like to include Google OAuth, the Schema file should be as follows:
-
-``` javascript
-const userSchema = new Schema({
-    name: {
-        type: String,
-        required: true
-    },
-    email: {
-        type: String,
-        required: true,
-        unique: true
-    },
-    password: {
-        type: String,
-        required: function() {
-            return !this.googleId; // Password is required only if googleId is not present
-        }
-    },
-    googleId: {
-        type: String, // Stores the unique Google account ID for OAuth users
-        default: null
-    },
-    cartData: {
-        type: Object,
-        default: {}
-    }
-}, { minimize: false });
-```
-
-- You are advised to use `static methods` for signup and login. If you need a refresher, return to the [MERN Auth Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9g8OhpOZxNdhXggFz2lOuCT).
-
-- Use `POSTMAN` to test the `Sign up and Login` actions. Remember to also check your databaase on Atlas accordingly.
-
-- Troubleshoot if any error is encountered.
-
+- Implement all the functionalities of the full-satck applcation
+- NOTE: You are to implement the payment gateway using `STRIPE`.
+- When a payment is successful, the user should be redirected to the `Home Page` and the user cart emptied.
+- When a payment fails, the user should be redirected to the cart page with all cart items previously added.
 
 ## SUBMIT YOUR PROJECT:
 
-### After completing Milestone 2, do the following:
+### After completing Milestone 5, do the following:
 
 - **Create a Loom video**: Once completed, record a video of at least 4 minutes using Loom, with your face visible as you share your screen. Provide a detailed explanation of each component used in your code and how they interconnect. Note that the code will not be reviewed if the video does not meet the minimum requirements.
 
-- **Deploy the project**: Deploy your project on Render.com and ensure it is accessible via POSTMAN. If you need help deploying the backend folder of your application, watch this [VIDEO by GreatStack](https://www.youtube.com/watch?v=cVEOhgPziO8). NOTE: To avoid deployment errors, `.env` and the `node_modules` should not be pushed to GitHub. This can be done by including them in the `.gitignore` file.
+- **Deploy the project**: Make sure the full-stack has been deployed on Render.com. NOTE: To avoid deployment errors, `.env` and the `node_modules` should not be pushed to GitHub. This can be done by including them in the `.gitignore` file.
 
 - **Add a professional README**: Update the README file for the project, including the link to your Loom recording and the render deployment.
 
@@ -124,8 +66,6 @@ const userSchema = new Schema({
 - **Merge approved code**: After receiving approval, merge your changes into the development branch.
 
 *Remember, you have a MAXIMUM of 3 code reviews per project*
-
-### NOTE: In Module 4, you are only required to complete *Milestone 1* and *Milestone 2* of the Flower Delivery Website project. The *Milestone 3* and *Milestone 4* will be completed in Module 5 of the curriculum.
 
 
 ## You're on your way to creating a stunning E-Commerce website! 🚀 Keep coding and exploring! 💻

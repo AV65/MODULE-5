@@ -1,4 +1,4 @@
-# Flower Delivery Website [Milestone 2] (Backend API)
+# Flower Delivery Website [Milestone 5] (FUll-stack)
 
 ## 🚀 Week 4 has been reserved for project completion.
 
