@@ -78,6 +78,9 @@ flower-delivery-app/
 
 - There should be a pop up when a flower is added to the database. You are advised to use a React package for simplicity.
 
+- Watch this [video]() to understand the general flow of the implementationa and app.
+
+
 ## SUBMIT YOUR PROJECT:
 
 ### After completing Milestone 3, do the following:

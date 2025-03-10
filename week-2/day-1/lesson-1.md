@@ -59,10 +59,11 @@ flower-delivery-app/
 - NOTE: Exclude the `Subscription Page`.
 - The `Menu` should also be implemented for various screen sizes accordingly.
 - Implement the Sign in or Sign up pop up.
+- NOTE: Users will use `email` and `password` to Sign up and Sign in. So implement 2 fields accordingly  as opposed to a single phone number field on the Figma design.
 - If you did not include OAuth, exclued the `Instantly login or sign up using Google` section.
 - Exclude the `Reset Your Passowrd` implementation.
 - NOTE: Users should not be able to add items to cart except they are signed in. That state can be tracked using `JWT Token` stored in local storage.
-- Watch this video to understand the general flow.
+- Watch this [video]() to understand the general flow of the implementationa and app.
 
 
 ## SUBMIT YOUR PROJECT:

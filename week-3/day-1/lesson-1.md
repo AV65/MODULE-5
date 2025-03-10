@@ -48,6 +48,8 @@ We have provided a Figma design template for your Flower Delivery website. Pleas
 - NOTE: You are to implement the payment gateway using `STRIPE`.
 - When a payment is successful, the user should be redirected to the `Home Page` and the user cart emptied.
 - When a payment fails, the user should be redirected to the cart page with all cart items previously added.
+- Watch this [video]() to understand the general flow of the implementationa and app.
+
 
 ## SUBMIT YOUR PROJECT:
 
