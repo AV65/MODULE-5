@@ -74,7 +74,7 @@ flower-delivery-app/
 </div>
 
 
-- You are advised to use a library like `Multer` to handle picture uploads. Note that an adin should be able to click on the `upload` picture and select a picture from their local device.
+- You are advised to use a library like `Multer` to handle picture uploads. Note that an admin should be able to click on the `upload` picture and select a picture from their local device.
 
 - There should be a pop up when a flower is added to the database. You are advised to use a React package for simplicity.
 

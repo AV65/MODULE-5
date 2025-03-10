@@ -1,5 +1,5 @@
 
-# Project: Flower Delivery Website [Milestone 4] (Frontend)
+# Project: Flower Delivery Website [Milestone 4] (Frontend - Main Website)
 
 ## Sneak Peek: Build a Flower Delivery Website
 
@@ -55,7 +55,7 @@ flower-delivery-app/
 ```
 
 - Create the complete responsive web design of the figma design provided above.
-- You are to design the `Home Page`, `Category Page`, `Product Page`, `About Us Page` and ``.
+- You are to design the `Home Page`, `Category Page`, `Product Page`, `About Us Page` and `Checkout Page (STEP 1 ONLY)`.
 - NOTE: Exclude the `Subscription Page`.
 - The `Menu` should also be implemented for various screen sizes accordingly.
 - Implement the Sign in or Sign up pop up.
